@@ -11,3 +11,7 @@ const matt = {
   technologies: ['javascript', 'typescript', 'web accessibility', 'react', 'ethersjs', 'hardhat', 'solidity', 'python']
 }
 ```
+
+### Recent Activity  
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
