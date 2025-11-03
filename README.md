@@ -1,17 +1,3 @@
-```js
-const matt = {
-  title: 'Senior UX Engineer',
-  company: 'Infura',
-  currentFocus: 'Furthering web3 UX, building monorepos and design systems',
-  favorites: {
-    food: 'steak',
-    game: 'Forza Horizon',
-    movie: 'Shawshank Redemption'
-  },
-  technologies: ['javascript', 'typescript', 'web accessibility', 'react', 'ethersjs', 'hardhat', 'solidity', 'python']
-}
-```
+Building with React, React Native, TypeScript, and Swift.
 
-### Recent Activity  
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+Web → fullstack → mobile. Since 2016.
